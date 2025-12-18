@@ -2,6 +2,9 @@
 
 A simple and intuitive **Expense Split Application** built using **Create React App** that helps users split expenses among friends and track balances easily. The app calculates who owes whom and by how much, making group expense management hassle-free.
 
+## 🔗 Live Demo
+https://spend-n-split.netlify.app
+
 ---
 
 ## 🚀 Features
